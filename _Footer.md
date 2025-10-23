@@ -3,10 +3,9 @@
 **Avengers Wiki** — Cuartel general para aprender Git y GitHub  
 Este proyecto es parte de una práctica educativa. La información proviene de Wikipedia y Marvel.com.
 
-📁 [Inicio del Wiki](Home)  
-🔗 [Repositorio en GitHub](https://github.com/AntonioSantosC/avengers)  
-📄 [Licencia del proyecto](https://github.com/AntonioSantosC/avengers/blob/main/LICENSE)  
-🛠 ¿Tienes sugerencias o mejoras? Usa los [issues del repositorio](https://github.com/AntonioSantosC/avengers/issues)
+📁 [Inicio del Wiki](https://github.com/holamundodjc/avengers/wiki#welcome-to-the-avengers-wiki)  
+🔗 [Repositorio en GitHub](https://github.com/holamundodjc/avengers)  
+🛠 ¿Tienes sugerencias o mejoras? Usa los [issues del repositorio](https://github.com/holamundodjc/avengers/issues)
 
 ---
 
