@@ -10,4 +10,4 @@ Este proyecto es parte de una práctica educativa. La información proviene de W
 
 ---
 
-© 2025 Antonio Santos C. Todos los derechos reservados.
+© 2025 David Javier C. Todos los derechos reservados.
